@@ -2,7 +2,7 @@
 
 > ALL Monster Cards **must** be created in PkmnCardgameBattleCalculatorDemo/PkmnCardgameBattleCalculatorDemo/BattleCalculatorDemo.Cards/MonsterCards/ folder 
 
- 1. Monster Cards **must** inherit BattleCalculatorDemo.Cards.MonsterCards.MonsterCard ckass
+ 1. Monster Cards **must** inherit BattleCalculatorDemo.Cards.MonsterCards.MonsterCard class
  2. Hp, Atk, and Def parameteres **must** set 
  3. Every Monster Card **must** have at least one BattleCalculatorDemo.AbstractionLayer.IMonsterType 
  4. If Monster Card can evolve it **must** implement BattleCalculatorDemo.Cards.ItemCards.Evolve.IEvolve interface
